@@ -30,6 +30,7 @@
         "group": "Get started",
         "pages": [
           "index",
+          "get-started/before-you-sign-up",
           "get-started/how-say-it-works",
           "get-started/move-from-microsoft-to-do"
         ]
