@@ -62,6 +62,7 @@
       {
         "group": "Account and privacy",
         "pages": [
+          "account/plans-and-billing",
           "account/your-data"
         ]
       }
